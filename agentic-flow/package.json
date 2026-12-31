@@ -130,7 +130,7 @@
     "dotenv": "^16.4.5",
     "express": "^5.1.0",
     "fastmcp": "^3.35.0",
-    "glob": "^14.0.4",
+    "glob": "^15.0.14",
     "gun": "^0.2020.1241",
     "http-proxy-middleware": "^3.0.5",
     "ruvector": "^0.3.14",
